@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renata e Wallace | Nosso Casamento</title>
+    <!-- Tailwind CSS para um design moderno e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts para um toque romântico -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .font-handwriting {
+            font-family: 'Great Vibes', cursive;
+        }
+        /* Efeito de fade-in para as seções */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-700">
+
+    <!-- Seção Principal (Hero) -->
+    <header class="bg-pink-50 min-h-screen flex flex-col items-center justify-center text-center p-6 relative overflow-hidden">
+        <!-- Detalhes florais decorativos -->
+        <div class="absolute -top-16 -left-16 w-48 h-48 bg-white/50 rounded-full opacity-50"></div>
+        <div class="absolute -bottom-20 -right-10 w-64 h-64 bg-white/50 rounded-full opacity-50"></div>
+
+        <div class="z-10">
+            <h2 class="text-3xl md:text-4xl text-gray-500 mb-4" data-aos="fade-down">Vamos nos casar!</h2>
+            <h1 class="font-handwriting text-7xl md:text-9xl text-pink-500 mb-4">Renata e Wallace</h1>
+            <p class="text-xl md:text-2xl text-gray-600 font-light">11 de Setembro de 2025</p>
+        </div>
+    </header>
+
+    <!-- Seção do Convite -->
+    <main class="container mx-auto px-6 py-20">
+        <section class="fade-in-section text-center max-w-3xl mx-auto">
+            <h2 class="font-handwriting text-6xl text-pink-400 mb-6">Nosso Jantar</h2>
+            <p class="text-lg leading-relaxed mb-4">
+                Com os corações cheios de alegria, temos a honra de convidar para o jantar de celebração do nosso casamento.
+                Preparamos tudo com muito carinho para compartilhar este momento único com as pessoas que mais amamos.
+            </p>
+            <p class="text-lg font-semibold text-gray-800">Sua presença é o nosso maior presente!</p>
+        </section>
+
+        <!-- Seção de Detalhes do Evento -->
+        <section class="fade-in-section mt-20 text-center">
+             <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-lg shadow-lg border border-pink-100">
+                <h3 class="font-handwriting text-5xl text-pink-400 mb-8">Detalhes</h3>
+                <div class="grid md:grid-cols-3 gap-8 text-lg">
+                    <!-- Data -->
+                    <div class="flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-pink-300 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                        <h4 class="font-semibold text-xl mb-1">Data</h4>
+                        <p>11 de Setembro de 2025</p>
+                    </div>
+                    <!-- Horário -->
+                    <div class="flex flex-col items-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-pink-300 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        <h4 class="font-semibold text-xl mb-1">Horário</h4>
+                        <p>Às 19:00 horas</p>
+                    </div>
+                    <!-- Local -->
+                    <div class="flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-pink-300 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        <h4 class="font-semibold text-xl mb-1">Local</h4>
+                        <p>Restaurante Dom Hélio</p>
+                        <p class="text-base text-gray-500">Park Shopping, Campo Grande</p>
+                    </div>
+                </div>
+                 <a href="https://www.google.com/maps/search/?api=1&query=Park+Shopping+Campo+Grande" target="_blank" class="mt-8 inline-block bg-pink-400 text-white font-bold py-3 px-8 rounded-full hover:bg-pink-500 transition duration-300">
+                    Ver no Mapa
+                </a>
+            </div>
+        </section>
+        
+        <!-- Seção de Fotos -->
+        <section class="fade-in-section mt-20 text-center max-w-3xl mx-auto">
+            <h2 class="font-handwriting text-6xl text-pink-400 mb-6">Nossas Memórias</h2>
+            <p class="text-lg leading-relaxed mb-8">
+                Adoraríamos ver a festa através dos seus olhos! Crie um álbum compartilhado no Google Fotos e clique no botão abaixo para compartilhar o link conosco.
+                Assim, todos poderão adicionar as fotos e vídeos que fizerem durante o nosso dia especial.
+            </p>
+            <!-- IMPORTANTE: Substitua o link "#" pelo link do seu álbum compartilhado do Google Fotos -->
+            <a href="#" target="_blank" class="bg-gray-800 text-white font-bold py-4 px-10 rounded-full hover:bg-gray-700 transition duration-300">
+                Compartilhe suas Fotos Aqui
+            </a>
+        </section>
+
+        <!-- Seção de Confirmação de Presença (RSVP) -->
+        <section class="fade-in-section mt-20 text-center max-w-3xl mx-auto">
+             <h2 class="font-handwriting text-6xl text-pink-400 mb-6">Confirme sua Presença</h2>
+             <p class="text-lg leading-relaxed mb-8">
+                Por favor, confirme sua presença até o dia 20 de Agosto de 2025.
+                Sua resposta é muito importante para nós!
+             </p>
+            <!-- IMPORTANTE: Substitua o link "#" pelo link do seu Google Forms -->
+            <a href="#" target="_blank" class="bg-pink-400 text-white font-bold py-4 px-10 rounded-full hover:bg-pink-500 transition duration-300 text-xl">
+                R.S.V.P.
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="text-center py-10 bg-pink-50 text-pink-400">
+        <p class="font-handwriting text-4xl">Com amor, Renata e Wallace</p>
+    </footer>
+    
+    <script>
+        // Script para o efeito de fade-in ao rolar a página
+        const sections = document.querySelectorAll('.fade-in-section');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+
+</body>
+</html>
+
